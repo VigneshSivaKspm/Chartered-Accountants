@@ -1,0 +1,70 @@
+/* Fluid Responsive Typography Scale (CSS clamp) */
+
+.type-hero {
+  font-family: var(--font-serif);
+  font-size: clamp(2.375rem, 1.5rem + 3vw, 4.75rem); /* 38px -> 76px */
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  font-weight: 400;
+}
+
+.type-editorial {
+  font-family: var(--font-serif);
+  font-size: clamp(2.125rem, 1.45rem + 2.4vw, 4.125rem); /* 34px -> 66px */
+  line-height: 1.16;
+  letter-spacing: -0.012em;
+  font-weight: 400;
+}
+
+.type-section {
+  font-family: var(--font-serif);
+  font-size: clamp(1.875rem, 1.35rem + 1.6vw, 3.25rem); /* 30px -> 52px */
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  font-weight: 400;
+}
+
+.type-service {
+  font-family: var(--font-serif);
+  font-size: clamp(1.3125rem, 1.15rem + 0.65vw, 1.875rem); /* 21px -> 30px */
+  line-height: 1.28;
+  font-weight: 400;
+}
+
+.type-supporting {
+  font-family: var(--font-serif);
+  font-size: clamp(1.125rem, 1.05rem + 0.35vw, 1.5rem); /* 18px -> 24px */
+  line-height: 1.35;
+  font-weight: 400;
+}
+
+.type-body {
+  font-family: var(--font-sans);
+  font-size: clamp(0.9375rem, 0.91rem + 0.16vw, 1.125rem); /* 15px -> 18px */
+  line-height: 1.65;
+}
+
+.type-financial {
+  font-family: var(--font-mono);
+  font-size: clamp(1rem, 0.92rem + 0.45vw, 1.625rem); /* 16px -> 26px */
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+.type-stat {
+  font-family: var(--font-serif);
+  font-size: clamp(2.125rem, 1.55rem + 2vw, 4rem); /* 34px -> 64px */
+  line-height: 1.05;
+  font-variant-numeric: tabular-nums;
+}
+
+.type-label {
+  font-family: var(--font-mono);
+  font-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.875rem); /* 12px -> 14px */
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

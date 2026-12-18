@@ -1,0 +1,55 @@
+/* Ledger & Financial Statement Presentation Styling */
+
+.ledger-surface {
+  background-color: var(--color-pure-white);
+  border: 1px solid var(--color-ledger-border);
+  border-radius: 10px;
+  box-shadow: 0 12px 32px -18px rgba(20, 38, 56, 0.14);
+}
+
+.ledger-double-rule {
+  border-top: 1px solid var(--color-midnight-ledger);
+  border-bottom: 3px double var(--color-midnight-ledger);
+}
+
+.ledger-row {
+  border-bottom: 1px solid var(--color-ledger-border);
+}
+
+.ledger-row:last-child {
+  border-bottom: none;
+}
+
+.ledger-total-row {
+  border-top: 1.5px solid var(--color-midnight-ledger);
+  border-bottom: 3px double var(--color-midnight-ledger);
+  background-color: rgba(235, 231, 221, 0.38);
+}
+
+.ledger-margin-guide {
+  position: relative;
+}
+
+.ledger-margin-guide::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(
+    180deg,
+    var(--color-antique-brass) 0%,
+    rgba(180, 154, 97, 0.25) 100%
+  );
+}
+
+/* Subtle paper grid rule for report headers */
+.ledger-paper-lines {
+  background-image: linear-gradient(
+    to bottom,
+    transparent 31px,
+    rgba(218, 223, 217, 0.42) 32px
+  );
+  background-size: 100% 32px;
+}
